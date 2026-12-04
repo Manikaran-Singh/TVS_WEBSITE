@@ -90,6 +90,17 @@ footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}footer h
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(max-width:820px){nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}.mb{display:block}
 .top,.grid2,footer .g{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.ff{grid-template-columns:1fr}.pl{grid-template-columns:1fr}section{padding:64px 0}.hero img.bk{top:12%;right:-30%;opacity:.45}}
+.btn{min-height:44px}.hero{min-height:100svh}.dock{display:none}
+@media(max-width:820px){html,body{overflow-x:hidden}.hero{padding:96px 0 84px}.hero img.bk{top:10%;right:-22%;width:105vw;opacity:.5}.hero p{font-size:1.05rem}
+.dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:10px;background:rgba(14,15,17,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+.dock a{flex:1;text-align:center;padding:12px;border-radius:3px;font-weight:600;border:1px solid var(--line)}.dock a.p{background:var(--red);border-color:var(--red)}
+footer{padding-bottom:110px}.toast{bottom:88px}nav a{padding:12px 0;font-size:1.05rem}.scroll{display:none}}
+@media(max-width:560px){.wrap{padding:0 16px}section{padding:52px 0}.sub{margin:10px 0 24px}.panel{padding:18px}
+.cta .btn,.find .btn,.row .btn{flex:1 1 100%}.hero h1{font-size:clamp(3rem,15vw,4.4rem)}
+.rail{padding:4px 16px 20px;margin:0 -16px}.card .im{height:170px}
+.stats b{font-size:1.15rem}.stats div{padding:12px}.stm{font-size:1.7rem}.gauge .n{font-size:3.2rem}.tot{font-size:2.6rem}
+.tl{padding-left:16px}.tl li{padding-left:14px}.est label{font-size:.95rem}
+.modal{align-items:end;padding:0}.modal .panel{width:100%;max-height:92svh;border-radius:14px 14px 0 0;transform:translateY(60px)}.modal.open .panel{transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -148,6 +159,7 @@ footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}footer h
 <div><label>Amount paid (₹)</label><input name="amt" type="number" min="0"><div class="err"></div></div></div>
 <div class="row"><button class="btn p" type="submit">Add record</button><button class="btn" type="button" data-close>Cancel</button></div></form></div></div>
 
+<div class="dock" role="navigation" aria-label="Quick actions"><a href="#tracker">Track service</a><a class="p" href="#booking">Book service</a></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
